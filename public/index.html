@@ -355,6 +355,27 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <style>
+.paths{padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.paths h2{font-family:var(--label,inherit);font-weight:500;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--mist);margin:0 0 18px}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pg a{display:flex;flex-direction:column;gap:6px;padding:20px 20px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:#111112;transition:border-color .25s,transform .25s}
+.pg a:hover{border-color:var(--kunyit);transform:translateY(-2px)}
+.pg b{font-size:19px;line-height:1.25;font-weight:700}.pg span{color:var(--mist);font-size:15px;line-height:1.45}.pg i{font-style:normal;color:var(--kunyit);font-weight:600;font-size:14px;margin-top:6px}
+@media (max-width:900px){.pg{grid-template-columns:1fr 1fr}}@media (max-width:520px){.pg{grid-template-columns:1fr}}
+.jrcta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:24px 26px;border:1px solid var(--line);border-radius:16px;background:#111112}
+.jrcta b{font-size:20px;display:block;margin-bottom:4px}.jrcta span{color:var(--mist)}
+</style>
+<section class="paths wrap" id="paths" aria-label="Mulai dari kebutuhan Anda" data-en-aria="Start with what you need">
+ <h2 data-en="Start with what you need">Mulai dari kebutuhan Anda</h2>
+ <div class="pg">
+  <a href="/jurnal/jasa-jahit-jas-pria-jakarta" data-en-href="/en/journal/made-to-measure-suits-jakarta"><b data-en="A suit made to your measure">Jas sesuai ukuran</b><span data-en="Fabric, cut, fittings and price range, explained.">Bahan, potongan, fitting, dan kisaran harga.</span><i data-en="Read the guide →">Baca panduannya →</i></a>
+  <a href="/jurnal/seragam-batik-perusahaan-pesanan-massal" data-en-href="/en/journal/bulk-corporate-uniforms-batik-jakarta"><b data-en="Uniforms for your company">Seragam untuk perusahaan</b><span data-en="Batik and polo uniforms in bulk, from design to delivery.">Batik dan polo pesanan massal, dari desain sampai kirim.</span><i data-en="Read the guide →">Baca panduannya →</i></a>
+  <a href="/jurnal/baju-lebaran-pria-2027-batik-koko-kurta" data-en-href="/en/journal/mens-lebaran-outfit-2027-batik-koko-kurta"><b data-en="An outfit for Lebaran">Baju untuk Lebaran</b><span data-en="Batik, koko or kurta: how to choose.">Batik, koko, atau kurta: cara memilih.</span><i data-en="Read the guide →">Baca panduannya →</i></a>
+  <a href="#collections"><b data-en="Ready-to-wear shirts">Kemeja siap pakai</b><span data-en="See the collection and ask about sizes.">Lihat koleksi dan tanya ukuran.</span><i data-en="See collections →">Lihat koleksi →</i></a>
+ </div>
+</section>
+
+<style>
 .about{padding-block:clamp(72px,10vw,150px);border-top:1px solid var(--line)}
 .about h2{font-weight:700;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;font-size:clamp(36px,6.4vw,104px);max-width:14ch}
 .about-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,72px)}
@@ -679,6 +700,7 @@ h1,h2,h3{text-wrap:balance}
 <a class="jc" href="/jurnal/kenapa-batik-asli-mahal-beda-dengan-batik-murah" data-en-href="/en/journal/why-real-batik-costs-more-than-cheap-batik" style="--c:var(--jade)"><img src="img/card-3.jpg" alt="Pria berkemeja batik parang cokelat di depan daun pisang" data-en-alt="Man in a brown parang batik shirt in front of banana leaves" loading="lazy"><div><span class="label" data-en="Guide · Batik prices">Panduan · Harga batik</span><h3 data-en="Why Is Batik So Expensive? How It Differs from Cheap Batik Online">Kenapa Batik Itu Mahal? Bedanya dengan Batik Murah di Online</h3><span class="rd" data-en="Read the article →">Baca artikel →</span></div></a>
 <a class="jc" href="/jurnal/baju-lebaran-pria-2027-batik-koko-kurta" data-en-href="/en/journal/mens-lebaran-outfit-2027-batik-koko-kurta" style="--c:var(--sogan)"><img src="img/ig-n3.jpg" alt="Pria berkemeja biru keabuan dan berpeci, bersandar di jendela" data-en-alt="Man in a blue-grey shirt and a black peci, leaning against a window" loading="lazy"><div><span class="label" data-en="Guide · Lebaran 2027">Panduan · Lebaran 2027</span><h3 data-en="Men’s Lebaran Outfit 2027: Batik, Koko or Kurta? How to Choose a Sharp, Comfortable Look">Baju Lebaran Pria 2027: Batik, Koko, atau Kurta? Cara Memilih yang Rapi dan Nyaman</h3><span class="rd" data-en="Read the article →">Baca artikel →</span></div></a>
  </div>
+ <div class="jrcta"><div><b data-en="Not sure which one fits you?">Belum yakin mana yang cocok?</b><span data-en="Tell us what you need. We will point you in the right direction.">Ceritakan kebutuhan Anda. Kami bantu arahkan.</span></div><a class="pill solid" href="https://wa.me/6281218497099?text=Halo%20Negarawan%2C%20saya%20ingin%20konsultasi%20dulu." data-en-href="https://wa.me/6281218497099?text=Hi%20Negarawan%2C%20I%27d%20like%20to%20talk%20it%20through%20first." data-en="Chat on WhatsApp">Chat WhatsApp</a></div>
 </section>
 <section class="faq wrap" id="faq">
  <div class="faq-grid">
